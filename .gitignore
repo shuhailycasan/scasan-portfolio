@@ -1,2 +1,5 @@
+node_modules/
+dist/
+.DS_Store
 CV_CASAN.pdf
 *:Zone.Identifier
