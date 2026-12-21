@@ -16,9 +16,8 @@ const open = ref(false);
 <template>
   <header class="fixed inset-x-0 top-0 z-40 border-b border-border/60 bg-background/70 backdrop-blur-xl">
     <nav class="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-8">
-      <a href="#home" class="flex items-center gap-2 text-lg font-extrabold tracking-tight">
-        <span class="grid h-8 w-8 place-items-center rounded-lg bg-gradient-to-br from-primary to-accent text-sm font-black text-primary-foreground shadow-[0_0_20px_-4px_var(--primary)]">S</span>
-        <span>SC<span class="text-primary">.</span></span>
+      <a href="#home" class="text-xl font-extrabold tracking-tight">
+        SC<span class="text-primary">.</span>
       </a>
 
       <ul class="hidden items-center gap-1 md:flex">
