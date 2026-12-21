@@ -1,4 +1,4 @@
-node_modules/
+app/node_modules/
 dist/
 .DS_Store
 CV_CASAN.pdf
