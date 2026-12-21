@@ -76,11 +76,10 @@ export const projects = [
   },
   {
     name: 'UNIPINS',
-    tag: 'Campus Merchandise Marketplace · 2026',
-    status: 'In Progress',
+    tag: 'Campus Merchandise Marketplace · Live',
     description:
-      'A campus marketplace giving student organizations and creators dedicated storefronts to sell merchandise, with product sorting, new/popular/low-stock indicators, and inventory and order management.',
-    links: [],
+      'A university merchandise marketplace giving student organizations dedicated storefronts to sell merch. Live at unipins.app and currently used by school orgs, with product sorting, new/popular/low-stock indicators, and inventory and order management.',
+    links: [{ label: 'Live Site', href: 'https://unipins.app/' }],
   },
   {
     name: 'Starfine Jewelry Inventory',
