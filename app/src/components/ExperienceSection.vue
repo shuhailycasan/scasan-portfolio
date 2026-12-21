@@ -14,13 +14,13 @@ import { experience } from '@/data';
         <Card
           v-for="(job, index) in experience"
           :key="job.company"
-          v-reveal="index * 100"
+          v-reveal="index * 45"
           class="group border-border/80 bg-card/60 p-6 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 sm:p-7"
         >
           <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
             <div class="flex items-start gap-4">
               <div class="grid h-12 w-12 shrink-0 place-items-center rounded-xl border border-border bg-white p-1.5 shadow-sm">
-                <img :src="job.logo" :alt="`${job.company} logo`" class="h-full w-full object-contain">
+                <img :src="job.logo" :alt="`${job.company} logo`" class="h-full w-full object-contain" width="48" height="48" loading="lazy">
               </div>
               <div>
                 <h3 class="text-lg font-semibold">{{ job.role }}</h3>
@@ -28,7 +28,7 @@ import { experience } from '@/data';
                 <p class="mt-0.5 text-xs text-muted-foreground">{{ job.location }}</p>
               </div>
             </div>
-            <Badge variant="outline" class="w-fit shrink-0 font-mono text-[11px] text-muted-foreground">{{ job.date }}</Badge>
+            <Badge variant="outline" class="w-fit shrink-0 font-mono text-xs text-muted-foreground">{{ job.date }}</Badge>
           </div>
 
           <ul class="mt-5 space-y-2.5 border-t border-border/70 pt-5 text-sm leading-relaxed text-muted-foreground sm:text-[15px]">

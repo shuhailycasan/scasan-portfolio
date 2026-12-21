@@ -17,12 +17,12 @@ const icons = { Code2, Server, Brain, Cloud };
         <Card
           v-for="(group, index) in skillGroups"
           :key="group.title"
-          v-reveal="index * 80"
+          v-reveal="index * 45"
           class="border-border/80 bg-card/60 p-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40"
         >
           <div class="flex items-center gap-3">
             <div class="grid h-9 w-9 place-items-center rounded-lg bg-primary/10 text-primary">
-              <component :is="icons[group.icon]" class="h-[18px] w-[18px]" />
+              <component :is="icons[group.icon]" class="h-[18px] w-[18px]" aria-hidden="true" />
             </div>
             <h3 class="text-sm font-semibold">{{ group.title }}</h3>
           </div>
@@ -39,6 +39,9 @@ const icons = { Code2, Server, Brain, Cloud };
                 alt=""
                 class="h-4 w-4 object-contain"
                 :class="item.light && 'rounded-sm bg-white p-px'"
+                width="16"
+                height="16"
+                loading="lazy"
               >
               {{ item.name }}
             </Badge>
@@ -47,11 +50,11 @@ const icons = { Code2, Server, Brain, Cloud };
       </div>
 
       <div class="mt-6 grid gap-6 lg:grid-cols-2">
-        <Card v-reveal="80" class="border-border/80 bg-card/60">
+        <Card v-reveal="45" class="border-border/80 bg-card/60">
           <CardContent class="p-6 sm:p-7">
             <div class="mb-4 flex items-center gap-3">
               <div class="grid h-9 w-9 place-items-center rounded-lg bg-primary/10 text-primary">
-                <Award class="h-[18px] w-[18px]" />
+                <Award class="h-[18px] w-[18px]" aria-hidden="true" />
               </div>
               <h3 class="text-base font-semibold">Certifications</h3>
             </div>
@@ -64,11 +67,11 @@ const icons = { Code2, Server, Brain, Cloud };
           </CardContent>
         </Card>
 
-        <Card v-reveal="160" class="border-border/80 bg-card/60">
+        <Card v-reveal="90" class="border-border/80 bg-card/60">
           <CardContent class="p-6 sm:p-7">
             <div class="mb-4 flex items-center gap-3">
               <div class="grid h-9 w-9 place-items-center rounded-lg bg-primary/10 text-primary">
-                <GraduationCap class="h-[18px] w-[18px]" />
+                <GraduationCap class="h-[18px] w-[18px]" aria-hidden="true" />
               </div>
               <h3 class="text-base font-semibold">Education</h3>
             </div>

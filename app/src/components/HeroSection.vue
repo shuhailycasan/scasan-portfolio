@@ -34,7 +34,7 @@ onUnmounted(() => clearInterval(timer));
         </Badge>
 
         <p class="mb-3 font-mono text-sm text-primary">Hello, I'm</p>
-        <h1 class="text-5xl font-extrabold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
+        <h1 class="text-balance text-5xl font-extrabold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
           Shuhaily <span class="text-gradient">Casan</span>
         </h1>
 
@@ -46,16 +46,16 @@ onUnmounted(() => clearInterval(timer));
           <span class="animate-pulse text-primary">_</span>
         </p>
 
-        <p class="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">
+        <p class="mt-5 max-w-xl text-pretty text-base leading-relaxed text-muted-foreground sm:text-lg">
           {{ profile.summary }}
         </p>
 
         <div class="mt-8 flex flex-wrap items-center gap-3">
           <a href="#projects" :class="buttonVariants({ size: 'lg' })">
-            View My Work <ArrowUpRight class="h-4 w-4" />
+            View My Work <ArrowUpRight class="h-4 w-4" aria-hidden="true" />
           </a>
           <a href="#contact" :class="buttonVariants({ variant: 'outline', size: 'lg' })">
-            Get in Touch <Mail class="h-4 w-4" />
+            Get in Touch <Mail class="h-4 w-4" aria-hidden="true" />
           </a>
           <div class="ml-1 flex items-center gap-1">
             <a :href="profile.github" target="_blank" rel="noopener" aria-label="GitHub" :class="buttonVariants({ variant: 'ghost', size: 'icon' })">
@@ -68,7 +68,7 @@ onUnmounted(() => clearInterval(timer));
         </div>
 
         <div class="mt-8 flex items-center gap-2 text-sm text-muted-foreground">
-          <MapPin class="h-4 w-4 text-primary" />
+          <MapPin class="h-4 w-4 text-primary" aria-hidden="true" />
           {{ profile.location }}
         </div>
       </div>
@@ -90,8 +90,8 @@ onUnmounted(() => clearInterval(timer));
           <div class="absolute -right-3 top-1/3 animate-float rounded-xl border border-border bg-card/80 px-3 py-2 text-xs font-semibold shadow-lg backdrop-blur-md [animation-delay:-5s] sm:-right-6">
             Vue <span class="text-emerald-300">3</span>
           </div>
-          <div class="absolute -bottom-4 left-6 animate-float rounded-xl border border-border bg-card/80 px-3 py-2 text-xs font-semibold shadow-lg backdrop-blur-md [animation-delay:-9s]">
-            <Sparkles class="mr-1 inline h-3.5 w-3.5 text-accent" /> AI Tooling
+          <div class="absolute -bottom-4 left-6 rounded-xl border border-border bg-card/80 px-3 py-2 text-xs font-semibold shadow-lg backdrop-blur-md">
+            <Sparkles class="mr-1 inline h-3.5 w-3.5 text-accent" aria-hidden="true" /> AI Tooling
           </div>
         </div>
       </div>

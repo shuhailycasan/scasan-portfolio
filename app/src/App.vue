@@ -32,9 +32,15 @@ onUnmounted(() => observer?.disconnect());
 
 <template>
   <div class="relative min-h-screen overflow-x-clip">
+    <a
+      href="#main"
+      class="sr-only z-50 rounded-lg bg-primary px-4 py-2 font-semibold text-primary-foreground focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
+    >
+      Skip to content
+    </a>
     <GeometricBackground />
     <SiteNav :active-id="activeId" />
-    <main>
+    <main id="main" tabindex="-1" class="outline-none">
       <HeroSection />
       <AboutSection />
       <ExperienceSection />

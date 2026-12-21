@@ -15,7 +15,7 @@ import { projects } from '@/data';
         <Card
           v-for="(project, index) in projects"
           :key="project.name"
-          v-reveal="(index % 3) * 90"
+          v-reveal="(index % 3) * 45"
           class="group relative flex flex-col overflow-hidden border-border/80 bg-card/60 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 hover:shadow-[0_0_40px_-12px_var(--primary)]"
         >
           <div class="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-primary to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div>
@@ -37,7 +37,8 @@ import { projects } from '@/data';
               rel="noopener"
               class="inline-flex items-center gap-1 text-sm font-semibold text-primary transition hover:text-foreground"
             >
-              {{ link.label }} <ArrowUpRight class="h-3.5 w-3.5" />
+              {{ link.label }} <ArrowUpRight class="h-3.5 w-3.5" aria-hidden="true" />
+              <span class="sr-only">(opens in new tab)</span>
             </a>
           </div>
           <p v-else-if="project.note" class="mt-5 border-t border-border/70 pt-4 text-xs text-muted-foreground">{{ project.note }}</p>

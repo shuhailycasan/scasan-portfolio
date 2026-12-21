@@ -76,7 +76,7 @@
 }
 
 @keyframes rise {
-  from { opacity: 0; transform: translateY(18px); }
+  from { opacity: 0; transform: translateY(12px); }
   to { opacity: 1; transform: none; }
 }
 
@@ -97,6 +97,11 @@
 
   h1, h2, h3, h4 {
     letter-spacing: -0.03em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
   }
 
   ::selection {
@@ -147,8 +152,8 @@
 
   .reveal {
     opacity: 0;
-    transform: translateY(24px);
-    transition: opacity 0.7s var(--ease-brand), transform 0.7s var(--ease-brand);
+    transform: translateY(14px);
+    transition: opacity 0.45s var(--ease-brand), transform 0.45s var(--ease-brand);
     transition-delay: var(--reveal-delay, 0ms);
   }
 
@@ -159,15 +164,15 @@
 
   .hero-copy > *,
   .hero-visual {
-    animation: rise 0.7s var(--ease-brand) both;
+    animation: rise 0.55s var(--ease-brand) both;
   }
 
-  .hero-copy > *:nth-child(2) { animation-delay: 0.08s; }
-  .hero-copy > *:nth-child(3) { animation-delay: 0.16s; }
-  .hero-copy > *:nth-child(4) { animation-delay: 0.24s; }
-  .hero-copy > *:nth-child(5) { animation-delay: 0.32s; }
-  .hero-copy > *:nth-child(6) { animation-delay: 0.4s; }
-  .hero-visual { animation-delay: 0.2s; }
+  .hero-copy > *:nth-child(2) { animation-delay: 0.06s; }
+  .hero-copy > *:nth-child(3) { animation-delay: 0.12s; }
+  .hero-copy > *:nth-child(4) { animation-delay: 0.18s; }
+  .hero-copy > *:nth-child(5) { animation-delay: 0.24s; }
+  .hero-copy > *:nth-child(6) { animation-delay: 0.3s; }
+  .hero-visual { animation-delay: 0.15s; }
 
   .fade-enter-active,
   .fade-leave-active {

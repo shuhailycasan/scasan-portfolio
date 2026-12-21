@@ -44,7 +44,7 @@ const open = ref(false);
           target="_blank"
           rel="noopener"
           aria-label="GitHub"
-          class="hidden h-9 w-9 place-items-center rounded-lg border border-border bg-card/50 text-muted-foreground transition hover:border-primary/50 hover:text-foreground sm:grid"
+          class="hidden h-11 w-11 place-items-center rounded-lg border border-border bg-card/50 text-muted-foreground transition hover:border-primary/50 hover:text-foreground sm:grid"
         >
           <img :src="githubIcon" alt="" class="h-4 w-4">
         </a>
@@ -52,7 +52,7 @@ const open = ref(false);
         <Sheet v-model:open="open">
           <SheetTrigger as-child>
             <Button variant="outline" size="icon" class="md:hidden" aria-label="Open navigation">
-              <Menu class="h-5 w-5" />
+              <Menu class="h-5 w-5" aria-hidden="true" />
             </Button>
           </SheetTrigger>
           <SheetContent side="right" class="w-72 border-border bg-background/95 p-6 backdrop-blur-xl">
@@ -61,8 +61,8 @@ const open = ref(false);
             <div class="flex items-center justify-between">
               <span class="text-lg font-extrabold">SC<span class="text-primary">.</span></span>
               <SheetClose as-child>
-                <Button variant="ghost" size="icon-sm" aria-label="Close navigation">
-                  <X class="h-5 w-5" />
+                <Button variant="ghost" size="icon" aria-label="Close navigation">
+                  <X class="h-5 w-5" aria-hidden="true" />
                 </Button>
               </SheetClose>
             </div>
@@ -71,7 +71,7 @@ const open = ref(false);
                 <a
                   :href="`#${link.id}`"
                   :class="cn(
-                    'block rounded-lg px-3 py-2.5 text-base font-medium transition-colors',
+                    'flex min-h-11 items-center rounded-lg px-3 text-base font-medium transition-colors',
                     activeId === link.id
                       ? 'bg-primary/10 text-primary'
                       : 'text-muted-foreground hover:bg-secondary hover:text-foreground'
@@ -83,10 +83,10 @@ const open = ref(false);
               </li>
             </ul>
             <div class="mt-auto flex items-center gap-2 border-t border-border pt-4">
-              <a :href="profile.github" target="_blank" rel="noopener" class="flex flex-1 items-center justify-center gap-2 rounded-lg border border-border py-2 text-sm font-medium text-muted-foreground transition hover:border-primary/50 hover:text-foreground">
+              <a :href="profile.github" target="_blank" rel="noopener" class="flex min-h-11 flex-1 items-center justify-center gap-2 rounded-lg border border-border text-sm font-medium text-muted-foreground transition hover:border-primary/50 hover:text-foreground">
                 <img :src="githubIcon" alt="" class="h-4 w-4"> GitHub
               </a>
-              <a :href="profile.linkedin" target="_blank" rel="noopener" class="flex flex-1 items-center justify-center gap-2 rounded-lg border border-border py-2 text-sm font-medium text-muted-foreground transition hover:border-primary/50 hover:text-foreground">
+              <a :href="profile.linkedin" target="_blank" rel="noopener" class="flex min-h-11 flex-1 items-center justify-center gap-2 rounded-lg border border-border text-sm font-medium text-muted-foreground transition hover:border-primary/50 hover:text-foreground">
                 <img :src="linkedinIcon" alt="" class="h-4 w-4"> LinkedIn
               </a>
             </div>
